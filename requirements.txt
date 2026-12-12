@@ -1,0 +1,3 @@
+# Install current releases; pinned legacy versions are incompatible with Python 3.14.
+pywebview
+pyinstaller

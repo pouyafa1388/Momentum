@@ -1,0 +1,18 @@
+# PyInstaller build artifacts
+build/
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Packaged distribution snapshot
+Momentum_Branded_TimeBlocks_Update.zip
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
